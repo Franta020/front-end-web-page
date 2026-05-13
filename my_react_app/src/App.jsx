@@ -1,7 +1,7 @@
 import React from "react";
 
 function App() {
-  return <div>Hello</div>;
+  return <div className="text-center">Hello</div>;
 }
 
 export default App;
